@@ -18,3 +18,6 @@
 5. Aomni is an information retrieval AI agent that is able to find, extract, and process any data for you on the internet.
  https://www.aomni.com
 
+6. Codeium 用于 VScode 的 AI 辅助编码插件。
+    https://codeium.com/
+    https://marketplace.visualstudio.com/items?itemName=Codeium.codeium
